@@ -28,6 +28,9 @@ ram_*.bin
 *.dmp
 
 # Divers
+.env
+.env.*
+!.env.example
 *.log
 __pycache__/
 *.pyc

@@ -3,6 +3,16 @@
 Notable changes to **ykw1-re-data-map** (Yo-kai Watch 1, Nintendo 3DS, Europe).
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions are the Git tags.
 
+## [1.4.1] - 2026-12-29
+
+### Added
+- Collaboration & security pack from `github-project-blueprint`: `CONTRIBUTING.md`, `SECURITY.md`, `.github/CODEOWNERS`, `.github/PULL_REQUEST_TEMPLATE.md`, and `.github/ISSUE_TEMPLATE/{bug_report.yml,feature_request.yml,config.yml}`.
+- `tests/test_repo_integrity.py` guarding against forbidden binaries/secrets and broken relative Markdown links.
+
+### Changed
+- `.gitignore`: added `.env` / `.env.*` secret-exclusion patterns.
+- Adopted strict SemVer (`v1.4.1`) for releases going forward.
+
 ## [1.4] - 2026-12-22
 
 ### Added
