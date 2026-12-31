@@ -1,7 +1,7 @@
 ﻿# ykw1-re-data-map
 
 [![Tests](https://github.com/Falioro/ykw1-re-data-map/actions/workflows/test.yml/badge.svg)](https://github.com/Falioro/ykw1-re-data-map/actions/workflows/test.yml)
-[![Release v1.4](https://img.shields.io/badge/release-v1.4-blue.svg)](CHANGELOG.md)
+[![Release v1.4.1](https://img.shields.io/badge/release-v1.4.1-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 [![Docs: CC BY-NC-SA 4.0](https://img.shields.io/badge/docs%20%26%20data-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE-docs.md)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B%20(stdlib%20only)-blue.svg)](https://www.python.org/)

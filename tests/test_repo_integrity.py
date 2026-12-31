@@ -29,6 +29,10 @@ FORBIDDEN_EXTENSIONS: tuple[str, ...] = (
     ".dll",
     ".zip",
     ".7z",
+    ".fa",
+    ".yw",
+    ".sav",
+    ".ips",
 )
 
 UNVERIFIED_MARKERS: tuple[str, ...] = (
